@@ -34,50 +34,35 @@ Council Staff- Accesses the statistics to understand youth-offending information
 Note: These actors do not need separate accounts because the application will not have a login or registration feature.
 
 ### Use Cases
-UC1 – View Dashboard
-*Description: Allows users to access the dashboard and view an overview of youth crime statistics in Bristol.
+| UC1 | View Dashboard |
+| ------------------- | ------------- |
+| **Description** | Allows users to access the dashboard and view an overview of youth crime statistics in Bristol |
+| **Actor** | General User, Researcher, Council Officer |
+| **Assumptions** | The user has access to the dashboard and the dataset has been loaded successfully |
+| **Steps** |	1. User opens the dashboard. 2. System loads the available statistics. 3. System displays an overview of the youth crime data |
+| **Variations** | If the data cannot be loaded, the system displays an error message |
+| **Non-functional** | The dashboard should load within a reasonable amount of time |
+| **Issues** | None currently identified |
 
-*Actors: General User, Researcher, Council Officer
+| UC2 | View Ward Statistics |
+| -------------- | ---------------- |
+| **Description** | Allows users to view youth offender counts, estimated population and offending rates for individual Bristol wards |
+| **Actors** | General User, Researcher, Council Officer |
+| **Assumptions** | The dataset contains the relevant ward information |
+| **Steps** |	1. User selects a ward. 2. System retrieves the ward's statistics. 3. System displays the information to the user |
+| **Variations**| If a ward is not available, the system informs the user |
+| **Non-functional** | Statistics should be displayed clearly and accurately |
+| **Issues** | The available dataset covers the 2016/17 period |
 
-*Assumptions: The user has access to the dashboard and the dataset has been loaded successfully.
-
-*Steps	1. User opens the dashboard. 2. System loads the available statistics. 3. System displays an overview of the youth crime data.
-
-*Variations: If the data cannot be loaded, the system displays an error message.
-
-*Non-functional: The dashboard should load within a reasonable amount of time.
-
-*Issues: None currently identified.
-
-UC2 – View Ward Statistics
-*Description: Allows users to view youth offender counts, estimated population and offending rates for individual Bristol wards.
-
-*Actors: General User, Researcher, Council Officer
-
-*Assumptions: The dataset contains the relevant ward information.
-
-*Steps	1. User selects a ward. 2. System retrieves the ward's statistics. 3. System displays the information to the user.
-
-*Variations: If a ward is not available, the system informs the user.
-
-*Non-functional: Statistics should be displayed clearly and accurately.
-
-*Issues: The available dataset covers the 2016/17 period.
-
-UC3 – Search for a Ward
-*Description: Allows users to search for a specific Bristol ward to find its youth crime statistics.
-
-*Actors: General User, Researcher, Council Officer
-
-*Assumptions: The ward exists in the dataset.
-
-*Steps	1. User enters a ward name in the search field. 2. System checks the dataset. 3. System displays the matching ward and its statistics.
-
-*Variations: If no matching ward is found, the system displays a message.
-
-*Non-functional: Search results should be returned quickly.
-
-*Issues: None currently identified.
+| UC3 | Search for a Ward |
+| -------------- | ---------------- |
+| **Description** | Allows users to search for a specific Bristol ward to find its youth crime statistics |
+| **Actors** | General User, Researcher, Council Officer |
+| **Assumptions** | The ward exists in the dataset |
+| **Steps** | 1. User enters a ward name in the search field. 2. System checks the dataset. 3. System displays the matching ward and its statistics.
+| **Variations** | If no matching ward is found, the system displays a message |
+| **Non-functional** | Search results should be returned quickly |
+| **Issues** | None currently identified |
 
 USE CASE DIAGRAM
 <img width="1536" height="1024" alt="Use Case Diagram" src="https://github.com/user-attachments/assets/a5c28b9a-1f8c-4f90-89be-8687ec783d9e" />
