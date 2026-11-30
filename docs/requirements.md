@@ -91,10 +91,7 @@ Non-functional requirements describe the quality, performance and usability of t
 | **NFR1	Usability** | The system shall provide a simple and user-friendly interface that allows users to navigate the dashboard easily. UC1, UC2, UC3 |
 | **NFR2 Performance** | The system shall load dashboard information and return ward search results within a reasonable amount of time. UC1, UC3 |
 | **NFR3	Reliability** | The system shall display appropriate error messages when the dataset cannot be loaded or requested information is unavailable. UC1, UC2, UC3 |
-
 | **NFR4 Accuracy** | The system shall display statistics accurately according to the information provided in the dataset. UC1, UC2, UC3 |
-
 | **NFR5	Compatibility** | The system shall be accessible through commonly used modern web browsers. UC1, UC2, UC3 |
-
-| **NFR6: Readability** | The system shall present statistics in a clear and understandable format. UC1, UC2|
+| **NFR6: Readability** | The system shall present statistics in a clear and understandable format. UC1, UC2 |
 
